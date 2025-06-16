@@ -1,0 +1,3 @@
+* Today we started with a long session on 3D printing, and how it works, we learned some valuable information on how to send files from fusion, and how to create support for the 3D printed product and we practiced by making our own 3D printed stamp. 
+* We also learned about the 2 dimensional laser cutting, and how exactly it works, the various steps we needed go through with in order to create a laser printed product, and the different information we have to imput to make sure the product is correct. 
+* We then moved on to working on our own project, today we focused on making sure the motors work. We had a few issues because we found that the tyres couldnt move freely because the force of friction on the tyres was way to high so we began fixing that. 
